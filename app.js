@@ -133,7 +133,7 @@ function stats() {
 function render() {
   if (!editor && (tab === 'add' || tab === 'drivers')) tab = 'home';
   $('nav').innerHTML = `<div>${[['home', IC.home, _("Accueil")], ...(editor ? [['add', IC.add, _("Avance")], ['drivers', IC.people, _("Livreurs")]] : []), ['stats', IC.chart, _("Bilan")]].map(([v, i, t]) => `<button data-a="tab" data-v="${v}"${v === 'add' ? ' class="add"' : ''}${v === tab ? ' aria-current="page"' : ''}>${i}${t}</button>`).join('')}</div>`;
-  $('nav').hidden = tab === 'add'; ({ home, add, drivers, stats })[tab]();
+  document.body.classList.toggle('adding', tab === 'add'); ({ home, add, drivers, stats })[tab]();
 }
 /* Une synchro ne doit jamais effacer ce qui est en train d'être écrit */
 function refresh() { if ($('main').contains(document.activeElement) && document.activeElement.matches('input,select')) return; redraw(); }
