@@ -23,14 +23,16 @@
 <div id="load" hidden><p><i class="sp"></i><span id="loadT"></span></p></div>
 <div id="lock"><div>
 <svg class="k" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg>
-<h1>Avances livreurs</h1><p>Entre ton code à 4 chiffres</p>
-<input type="password" id="pin" aria-label="Code à 4 chiffres" inputmode="numeric" maxlength="4" autocomplete="off" placeholder="••••">
+<h1 data-t="Avances livreurs"></h1><p data-t="Entre ton code à 4 chiffres"></p>
+<input type="password" id="pin" aria-label="Code" inputmode="numeric" maxlength="4" autocomplete="off" placeholder="••••">
 <p class="err" id="lockE" role="alert"></p>
-<button class="btn go" data-a="login" id="loginB">Ouvrir</button>
-<button class="lk" data-a="linkBox">Lien Google Sheets</button>
-<div id="linkBox" hidden style="display:grid;gap:10rem"><p>Colle le lien de l'application Google (il finit par /exec). Une seule fois.</p>
+<button class="btn go" data-a="login" id="loginB" data-t="Ouvrir"></button>
+<button class="lk" data-a="linkBox" data-t="Lien Google Sheets"></button>
+<div id="linkBox" hidden style="display:grid;gap:10rem"><p data-t="Colle le lien de l'application Google (il finit par /exec). Une seule fois."></p>
 <input id="ex" type="url" aria-label="Lien Google" autocomplete="off" placeholder="https://script.google.com/…/exec"><p class="err" id="exE"></p>
-<div class="btns"><button class="btn go" data-a="linkSave">Enregistrer</button><button class="btn" data-a="linkCopy">Copier</button></div></div>
+<div class="btns"><button class="btn go" data-a="linkSave" data-t="Enregistrer"></button><button class="btn" data-a="linkCopy" data-t="Copier"></button></div></div>
+<div id="langBox"></div>
 </div></div>
+<script src="lang.js"></script>
 <script src="app.js"></script>
 </body></html>
