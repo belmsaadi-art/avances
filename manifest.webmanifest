@@ -9,8 +9,8 @@
   "id": "/avances/",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#1d1f26",
-  "theme_color": "#1d1f26",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
   "icons": [
     {
       "src": "icon-192.png",
